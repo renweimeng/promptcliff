@@ -1,0 +1,34 @@
+{
+  "name": "promptcliff",
+  "version": "0.1.0",
+  "description": "Find the request where prompt cache reuse dropped in local Codex and Claude Code traces",
+  "license": "MIT",
+  "type": "module",
+  "bin": {
+    "promptcliff": "bin/promptcliff.js"
+  },
+  "files": [
+    "bin/promptcliff.js",
+    "src",
+    "README.zh-CN.md",
+    "docs/METHODOLOGY.md"
+  ],
+  "keywords": [
+    "prompt-cache",
+    "codex",
+    "claude-code",
+    "tokens",
+    "profiling",
+    "cli"
+  ],
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "test": "node --test test/*.test.js",
+    "start": "node bin/promptcliff.js"
+  },
+  "dependencies": {
+    "gpt-tokenizer": "4.1.2"
+  }
+}

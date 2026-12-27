@@ -1,0 +1,17 @@
+node_modules/
+.cache/
+.private/
+.tmp/
+*.tgz
+*.html
+promptcliff*.svg
+promptcliff*.png
+*.log
+coverage/
+dist/
+*.jsonl
+!test/data/claude.jsonl
+!test/data/codex.jsonl
+!test/data/subagents/side.jsonl
+.env*
+.DS_Store
